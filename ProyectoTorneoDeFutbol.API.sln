@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProyectoTorneoDeFutbol", "ProyectoTorneoDeFutbol\ProyectoTorneoDeFutbol.csproj", "{3BEAF920-C85F-4C6E-AE60-A17B8CF2C16D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProyectoDeTorneosDeFutbol.Modelos", "ProyectoDeTorneosDeFutbol.Modelos\ProyectoDeTorneosDeFutbol.Modelos.csproj", "{1CD0C910-71C4-4D43-9EE4-02F2327D9861}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3BEAF920-C85F-4C6E-AE60-A17B8CF2C16D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BEAF920-C85F-4C6E-AE60-A17B8CF2C16D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BEAF920-C85F-4C6E-AE60-A17B8CF2C16D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BEAF920-C85F-4C6E-AE60-A17B8CF2C16D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CD0C910-71C4-4D43-9EE4-02F2327D9861}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CD0C910-71C4-4D43-9EE4-02F2327D9861}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CD0C910-71C4-4D43-9EE4-02F2327D9861}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CD0C910-71C4-4D43-9EE4-02F2327D9861}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B88897B9-4D77-45F0-82A3-8E5824AC0AB3}
+	EndGlobalSection
+EndGlobal
